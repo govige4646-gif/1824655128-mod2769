@@ -1,0 +1,13 @@
+{
+  "Dependencies": null,"Name":"高阶技能可传",
+"DisplayName":"高阶技能可传",
+"GameVersion":1.20,
+"Version":1.1,
+"Desc":"[作者]\r\n    tefeink\r\n[简介]\r\n修复了不能使用的BUG(尴尬= =)\n解锁功法中高阶技能不可传授的限制，所有高阶技能都可以进行传授了。",
+"Author":"TEFEINK",
+"UIPackage":null,
+"ID":"1824655128",
+"Flag":-1369820244,
+"Tags":["Usability"],
+"IncreasedDesc":"",
+"IsInsideCreat":false}
